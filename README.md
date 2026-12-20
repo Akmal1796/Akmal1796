@@ -1,49 +1,124 @@
-![MasterHead](https://qrangers.com/wp-content/uploads/2021/09/Banner-Introduction-to-3D-Animation.png)
-<h1 align="center">Hi 👋, I'm Mohamed Akmal</h1>
-<h3 align="center">A passionate full-stack developer from Sri Lanka</h3>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:0EA5E9&height=180&section=header&text=Mohamed%20Akmal&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descSize=15&descAlignY=62" alt="Mohamed Akmal — Software Engineer, Full-Stack and Mobile Developer" />
 
-# 💫 About Me: 
+  **Building reliable digital products, scalable APIs and intuitive mobile experiences.**
 
-<img align="right" alr="Coding" width="350" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
-<br><br>
+  Sri Lanka · BSc (Hons) in Computer Science · Best Research Project Award Recipient
 
-- 🔭 I’m currently working on [Online Freelancing Platfrom]([(https://github.com/Akmal1796/HireGo.lk)])
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-akmal/)
+  [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Akmal1796?tab=repositories)
+  ![Profile Views](https://komarev.com/ghpvc/?username=akmal1796&label=Profile%20views&color=2563eb&style=flat-square)
 
-- 🌱 I’m currently learning **React Native**
+  ![Available](https://img.shields.io/badge/Open%20to-Software%20Engineering%20%26%20Freelance%20Opportunities-16A34A?style=flat-square)
+</div>
 
-- 💬 Ask me about **Next JS, React JS, and Python**
+## 👨‍💻 About Me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akmal1796&label=Profile%20views&color=0e75b6&style=flat" alt="akmal1796" /> </p>
-<br><br>
+I'm a **backend-focused full-stack software engineer** from Sri Lanka with professional experience building web applications, REST APIs, real-time systems and Android mobile applications.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/https://www.linkedin.com/in/mohamed-akmal/) 
+- 💼 Previously worked as an **Associate Software Engineer at Webxkey**, following a software engineering internship.
+- 🎓 Graduated with a **BSc (Hons) in Computer Science** from Saegis Campus — Second Class Upper Division, CGPA **3.64/4.00**.
+- 🏆 Received the **Best Research Project Award** for an empirical study of mobile application battery consumption.
+- ⚙️ Experienced in taking applications from API design and database development to deployment and production support.
+- 🌱 Currently expanding my expertise in software architecture, mobile performance and AI-powered applications.
+- 🤝 Open to software engineering opportunities, freelance projects and technical collaborations.
 
+## 🛠️ Technology Stack
+
+### Languages & Frontend
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Backend & APIs
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-2563EB?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT%20%2F%20OAuth-334155?style=flat-square)
+
+### Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+### Infrastructure & Developer Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+## 🚀 Selected Projects & Experience
+
+| Project | What I worked on | Technologies |
+| :--- | :--- | :--- |
+| **[HireGo.lk](https://github.com/Akmal1796/HireGo.lk)** | Online freelancing platform connecting clients and service providers. | Web application development |
+| **Sports Booking Platform** | Backend development and Android app contributions: bookings, real-time chat, notifications, tournaments and auctions. | Django, DRF, React Native, PostgreSQL, WebSockets |
+| **Virtual Card Wallet** | Backend APIs, balance-aware business logic and sandbox payment/banking integrations. | FastAPI, Stripe, Plaid |
+| **Inventory & POS System** | Inventory workflows, CSV imports, database triggers and row-level security. | Next.js, Supabase, PostgreSQL |
+| **Corporate Website & CMS** | Website migration from WordPress to Next.js with content management and SEO improvements. | Next.js, Sanity CMS |
+| **AI Resume Analyzer** | Exploring AI-assisted resume analysis through a full-stack application. | Next.js, FastAPI |
+
+> Some professional projects are not linked because their source code may be private or client-owned. Explore my [public repositories](https://github.com/Akmal1796?tab=repositories) for available code.
+
+## 🎓 Research & Recognition
+
+**🏆 Best Research Project Award — BSc (Hons) in Computer Science, Saegis Campus**
+
+*Empirical Study of Battery Consumption Caused by Common Mobile App Design Anti-Patterns*
+
+I investigated how mobile application design and communication patterns influence battery consumption using a React Native experimental application and controlled, repeated tests on a physical Android device.
+
+- Compared periodic polling with WebSocket-based approaches against an idle baseline.
+- Collected empirical measurements using Android profiling and ADB-based tooling.
+- Observed higher energy consumption with polling and lower idle energy usage with the WebSocket approach under the tested conditions.
+
+**Research interests:** Mobile performance · Energy-efficient software · Software architecture · Empirical software engineering
+
+## 📊 GitHub Insights
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmal1796&theme=github_dark" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmal1796&theme=github" alt="GitHub profile contribution summary" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akmal1796&theme=github_dark" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akmal1796&theme=github" alt="GitHub activity statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akmal1796&theme=github_dark" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akmal1796&theme=github" alt="Public repository language distribution" />
+  </picture>
+</div>
+
+<sub>Public GitHub activity and language distribution do not represent my complete professional work or skill proficiency.</sub>
+
+## 🤝 Let's Connect
+
+I'm interested in building practical software that solves real business problems — from custom web platforms and mobile applications to backend services and integrations.
+
+- **Recruiters:** Open to software engineering and full-stack development roles.
+- **Businesses:** Available to discuss custom websites, web applications, mobile apps and APIs.
+- **Developers:** Happy to connect and collaborate on meaningful projects.
 
 <div align="center">
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmal1796&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=akmal1796&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akmal1796&theme=github_dark&utcOffset=8)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akmal1796&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akmal1796&theme=github_dark)
+  [![Contact me on LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-akmal/)
+  [![Explore my work](https://img.shields.io/badge/Explore%20My%20Work-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akmal1796?tab=repositories)
 
-![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=akmal1796&bg_color=0d1117&color=ffffff&line=40c463&point=fff7e0&area=true&hide_border=true)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:0EA5E9&height=100&section=footer" alt="" />
 </div>
-
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=akmal1796&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=akmal1796&theme=vue-dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=akmal1796&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=akmal1796&theme=vue-dark&no-frame=false&no-bg=false&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=akmal1796&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
