@@ -1,5 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:0EA5E9&height=180&section=header&text=Mohamed%20Akmal&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descSize=15&descAlignY=62" alt="Mohamed Akmal — Software Engineer, Full-Stack and Mobile Developer" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:0EA5E9&height=180&section=header&text=Mohamed%20Akmal&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20and%20Mobile%20Developer&descSize=15&descAlignY=62" alt="Mohamed Akmal - Software Engineer" />
+
 
   **Building reliable digital products, scalable APIs and intuitive mobile experiences.**
 
